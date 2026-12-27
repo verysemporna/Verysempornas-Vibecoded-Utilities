@@ -34,6 +34,14 @@ Turn off data roaming for each SIM in system settings. For a radio lock, record 
 
 The guard cannot prevent roaming registration or change the radio mode itself. It replaces other VPNs and checks every 1.5 seconds. Traffic can pass during transitions or if Android stops the app. Do not rely on it to prevent roaming charges. On-device testing is pending.
 
+## Silver Sparkle · Version 1
+
+A live wallpaper for Android 5 and up. Fine mica sparkles along four flowing silver folds. The animation pauses when hidden.
+
+[Download Silver Sparkle](./SilverSparkle-v1.apk?raw=true) · [Source and build instructions](./SilverSparkle-v1-source.zip?raw=true)
+
+Install the APK and select **Silver Sparkle** in Livewaller or the Android live wallpaper picker. There is no launcher shortcut.
+
 ## Contributors
 
 - **[Verysemporna](https://github.com/verysemporna)** created Keyboard XXS, directed its design, and tested it on Android.
