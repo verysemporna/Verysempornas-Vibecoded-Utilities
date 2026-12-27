@@ -42,6 +42,14 @@ A live wallpaper for Android 5 and up. Fine mica sparkles along four flowing sil
 
 Install the APK and select **Silver Sparkle** in Livewaller or the Android live wallpaper picker. There is no launcher shortcut.
 
+## Videview · Version 1
+
+A local video player for Android 7 and up. Rust handles playback controls and file access, and Android decodes the video.
+
+[Download Videview](Videview-v1.apk?raw=true) · [Source and build instructions](Videview-v1-source.zip?raw=true)
+
+Open a video in a file manager or your browser’s downloads and choose **Videview**. There’s no launcher shortcut. Double-tap either side to skip ten seconds, or tap the centre twice to pause or resume.
+
 ## Contributors
 
 - **[Verysemporna](https://github.com/verysemporna)** created Keyboard XXS, directed its design, and tested it on Android.
