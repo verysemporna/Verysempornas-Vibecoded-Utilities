@@ -15,3 +15,9 @@ A lightweight Android keyboard for Android 6 and up. The signed APK is under 50 
 All 95 printable ASCII characters are available on the standard layouts. Open **#+= → U+** for emoji or manual hexadecimal input. Adjust the spacebar, key size, colors and typing behavior in Settings.
 
 Clipboard history is optional and keeps up to 20 text clips in memory. Private text can be captured if the source app hasn't marked it sensitive. Tap **Off** in Clipboard to clear the history and disable it.
+
+
+## Contributors
+
+- **[Verysemporna](https://github.com/verysemporna)** created Keyboard XXS, directed its design, and tested it on Android.
+- **ChatGPT (OpenAI)** helped write the code, build the APK, and test the keyboard layouts.
