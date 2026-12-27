@@ -24,8 +24,17 @@ Take photos with auxiliary cameras that Android exposes to apps. DeepCam capture
 
 Open **Settings** to select a camera ID and resolution. Try ID 2 on the Y30. JPEG and PNG support colour profiles. RAW, zoom and MP4 recording depend on device support. Microphone audio is optional and off by default. Video recording still needs on-device testing.
 
+## Stop Edge Roaming · Version 1
+
+Experimental mobile data guard for Android 10 and up. A local VPN drops traffic when it detects roaming, a legacy mobile network or an unknown connection. It allows Wi-Fi and non-roaming LTE or NR.
+
+[Download Stop Edge Roaming](./StopEdgeRoaming-v1.apk?raw=true) · [Source code](./StopEdgeRoaming-v1-source.zip?raw=true)
+
+Turn off data roaming for each SIM in system settings. For a radio lock, record your original network mode and choose **LTE only** on the Vivo Y30 or **NR/LTE** on a 5G phone if available. Calls may fail without VoLTE.
+
+The guard cannot prevent roaming registration or change the radio mode itself. It replaces other VPNs and checks every 1.5 seconds. Traffic can pass during transitions or if Android stops the app. Do not rely on it to prevent roaming charges. On-device testing is pending.
+
 ## Contributors
 
 - **[Verysemporna](https://github.com/verysemporna)** created Keyboard XXS, directed its design, and tested it on Android.
 - **ChatGPT (OpenAI)** helped write the code, build the APK, and test the keyboard layouts.
-
