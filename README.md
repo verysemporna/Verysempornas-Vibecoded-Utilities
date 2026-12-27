@@ -16,8 +16,16 @@ All 95 printable ASCII characters are available on the standard layouts. Open **
 
 Clipboard history is optional and keeps up to 20 text clips in memory. Private text can be captured if the source app hasn't marked it sensitive. Tap **Off** in Clipboard to clear the history and disable it.
 
+## DeepCam · Version 1
+
+Take photos with auxiliary cameras that Android exposes to apps. DeepCam captured a colour photo using the Vivo Y30’s depth camera. It saves photographic images, not depth maps.
+
+[Download DeepCam](./DeepCam-v1.apk?raw=true) · [Source and build instructions](./DeepCam-v1-source.zip?raw=true)
+
+Open **Settings** to select a camera ID and resolution. Try ID 2 on the Y30. JPEG and PNG support colour profiles. RAW, zoom and MP4 recording depend on device support. Microphone audio is optional and off by default. Video recording still needs on-device testing.
 
 ## Contributors
 
 - **[Verysemporna](https://github.com/verysemporna)** created Keyboard XXS, directed its design, and tested it on Android.
 - **ChatGPT (OpenAI)** helped write the code, build the APK, and test the keyboard layouts.
+
