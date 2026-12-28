@@ -50,6 +50,14 @@ A local video player for Android 7 and up. Rust handles playback controls and fi
 
 Open a video in a file manager or your browser’s downloads and choose **Videview**. There’s no launcher shortcut. Double-tap either side to skip ten seconds, or tap the centre twice to pause or resume.
 
+## Tilings · Version 1
+
+A monochrome launcher for Android 8 and up with resizable glass tiles, media controls and radial menus.
+
+[Download Tilings](Tilings-v1.apk?raw=true) · [Source and build instructions](Tilings-v1-source.zip?raw=true)
+
+Choose **Tilings** as your default Home app. Swipe left for apps or right for settings. Song titles and opening the active player require optional notification access.
+
 ## Contributors
 
 - **[Verysemporna](https://github.com/verysemporna)** created Keyboard XXS, directed its design, and tested it on Android.
