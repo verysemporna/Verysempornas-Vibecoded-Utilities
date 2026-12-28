@@ -60,16 +60,6 @@ Video player without a launcher shortcut, purely for playing videos from your fi
 
 Set Videview as default when opening a video or in your settings.
 
-## Tilings
-
-`vvu.tilings`
-
-Best launcher I know, finally something a little unique for a text only-ish launcher
-
-[Download Tilings](Tilings-v1.apk?raw=true) · [Source and build instructions](Tilings-v1-source.zip?raw=true)
-
-It's beautiful. No material design (worst thing ever)
-
 ## Contributors
 
 - **[Verysemporna](https://github.com/verysemporna)** I prompt :3
