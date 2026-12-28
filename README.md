@@ -6,45 +6,37 @@ Tiny utility apps that cost me way too many tokens to slopcode. Enjoy!
 
 `vvu.keyboardxxs`
 
-A lightweight Android keyboard for Android 6 and up. The signed APK is under 50 KB and requests no permissions.
+Lightest weight keyboard I know of, shame on you everyone for lagging on my Vivo Y30
 
 [Download Keyboard XXS](./Keyboard-XXS-v1.apk?raw=true) · [Source and build instructions](./Keyboard-XXS-v1-source.zip?raw=true)
 
-1. Install the APK and open Keyboard XXS.
-2. Tap **Enable keyboard** and enable it in Android settings.
-3. Return to the app and tap **Choose keyboard**.
-
-All 95 printable ASCII characters are available on the standard layouts. Open **#+= → U+** for emoji or manual hexadecimal input. Adjust the spacebar, key size, colors and typing behavior in Settings.
-
-Clipboard history is optional and keeps up to 20 text clips in memory. Private text can be captured if the source app hasn't marked it sensitive. Tap **Off** in Clipboard to clear the history and disable it.
+We have ASCII. Emojis in the U+ tab, which is a subtab within symbols. 'Hex' to input your own Unicode characters.
 
 ## DeepCam
 
 `vvu.deepcam`
 
-Take photos with auxiliary cameras that Android exposes to apps. DeepCam captured a colour photo using the Vivo Y30’s depth camera. It saves photographic images, not depth maps.
+A camera app to use the ""DEPTH"" camera of cheap phones. No depth map because they're all just cheap 2004 flip phone sensors stuck on for visuals.
 
 [Download DeepCam](./DeepCam-v1.apk?raw=true) · [Source and build instructions](./DeepCam-v1-source.zip?raw=true)
 
-Open **Settings** to select a camera ID and resolution. Try ID 2 on the Y30. JPEG and PNG support colour profiles. RAW, zoom and MP4 recording depend on device support. Microphone audio is optional and off by default. Video recording still needs on-device testing.
+You can manually select camera ID's, default chosen ID is 2 because that's the depth cam on my Vivo Y30
 
-## Stop Edge Roaming
+# Stop Edge Roaming
 
 `vvu.stopedgeroaming`
 
-Experimental mobile data guard for Android 10 and up. A local VPN drops traffic when it detects roaming, a legacy mobile network or an unknown connection. It allows Wi-Fi and non-roaming LTE or NR.
+Experimental mobile data guard for Android 10 and up. A local VPN drops traffic when it detects roaming, a legacy mobile network or an unknown connection. It allows Wi-Fi and non-roaming LTE or NR. (ChatGPT wrote this idk)
 
 [Download Stop Edge Roaming](./StopEdgeRoaming-v1.apk?raw=true) · [Source code](./StopEdgeRoaming-v1-source.zip?raw=true)
 
-Turn off data roaming for each SIM in system settings. For a radio lock, record your original network mode and choose **LTE only** on the Vivo Y30 or **NR/LTE** on a 5G phone if available. Calls may fail without VoLTE.
-
-The guard cannot prevent roaming registration or change the radio mode itself. It replaces other VPNs and checks every 1.5 seconds. Traffic can pass during transitions or if Android stops the app. Do not rely on it to prevent roaming charges. On-device testing is pending.
+We used to pray for Adfree apps like these
 
 ## Livewaller
 
 `vvu.livewaller`
 
-Browse installed live wallpapers on Android 8 and up. Search by name or package, save favourites and open Android’s preview to apply a wallpaper.
+Live wallpaper manager because choosing your own wallpaper is too scary for OEMs like Vivo
 
 [Download Livewaller](./Livewaller-v1-build1.apk?raw=true) · [Source and build instructions](./Livewaller-v1-build1-source.zip?raw=true)
 
@@ -52,31 +44,31 @@ Browse installed live wallpapers on Android 8 and up. Search by name or package,
 
 `vvu.silversparkle`
 
-A live wallpaper for Android 5 and up. Fine mica sparkles along four flowing silver folds. The animation pauses when hidden.
+Shiny sparkly wavy live wallpaper, In no way inspired by a Japanese company's 7th generation gaming console!!
 
 [Download Silver Sparkle](./SilverSparkle-v1.apk?raw=true) · [Source and build instructions](./SilverSparkle-v1-source.zip?raw=true)
 
-Install the APK and select **Silver Sparkle** in Livewaller or the Android live wallpaper picker. There is no launcher shortcut.
+No launcher shortcut, use Livewaller or something
 
 ## Videview
 
 `vvu.videview`
 
-A local video player for Android 7 and up. Rust handles playback controls and file access, and Android decodes the video.
+Video player without a launcher shortcut, purely for playing videos from your file manager, browser download history or something alike.
 
 [Download Videview](Videview-v1.apk?raw=true) · [Source and build instructions](Videview-v1-source.zip?raw=true)
 
-Open a video in a file manager or your browser’s downloads and choose **Videview**. There’s no launcher shortcut. Double-tap either side to skip ten seconds, or tap the centre twice to pause or resume.
+Set Videview as default when opening a video or in your settings.
 
 ## Tilings
 
 `vvu.tilings`
 
-A monochrome launcher for Android 8 and up with resizable glass tiles, media controls and radial menus.
+Best launcher I know, finally something a little unique for a text only-ish launcher
 
 [Download Tilings](Tilings-v1.apk?raw=true) · [Source and build instructions](Tilings-v1-source.zip?raw=true)
 
-Choose **Tilings** as your default Home app. Swipe left for apps or right for settings. Song titles and opening the active player require optional notification access.
+It's beautiful. No material design (worst thing ever)
 
 ## Contributors
 
