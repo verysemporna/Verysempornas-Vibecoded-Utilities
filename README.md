@@ -40,16 +40,6 @@ Live wallpaper manager because choosing your own wallpaper is too scary for OEMs
 
 [Download Livewaller](./Livewaller-v1-build1.apk?raw=true) · [Source and build instructions](./Livewaller-v1-build1-source.zip?raw=true)
 
-## Silver Sparkle
-
-`vvu.silversparkle`
-
-Shiny sparkly wavy live wallpaper, In no way inspired by a Japanese company's 7th generation gaming console!!
-
-[Download Silver Sparkle](./SilverSparkle-v1.apk?raw=true) · [Source and build instructions](./SilverSparkle-v1-source.zip?raw=true)
-
-No launcher shortcut, use Livewaller or something
-
 ## Videview
 
 `vvu.videview`
