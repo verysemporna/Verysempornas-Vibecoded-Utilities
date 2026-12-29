@@ -2,7 +2,7 @@
 
 **A small toolkit for Android.**
 
-Five independent applications that solve specific problems, from entering unusual characters to accessing your phone’s less familiar hardware. Install only the utilities you need; none requires the others.
+Independent applications that solve specific problems, from entering unusual characters to accessing your phone’s less familiar hardware. Install only the utilities you need; none requires the others.
 
 ## The collection
 
