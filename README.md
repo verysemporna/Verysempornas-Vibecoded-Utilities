@@ -1,59 +1,47 @@
-# Verysemporna's Vibecoded Utilities
+# Verysemporna’s Vibecoded Utilities
 
-Tiny utility apps that cost me way too many tokens to slopcode. Enjoy!
+**A small toolkit for Android.**
 
-We used to pray for ad-free apps like these.
+Five independent applications that solve specific problems, from entering unusual characters to accessing your phone’s less familiar hardware. Install only the utilities you need; none requires the others.
 
-## Downloads
+## The collection
 
-All apps are version 1. [Browse the latest release](https://github.com/verysemporna/Verysempornas-Vibecoded-Utilities/releases/tag/v1).
+### Keyboard XXS
+A compact input method with ASCII characters, emoji selection, direct Unicode hexadecimal input, and optional sound and vibration feedback.
 
-| App | Android | APK | Source |
-| --- | --- | --- | --- |
-| Keyboard XXS | 6.0+ | [Download](https://github.com/verysemporna/Verysempornas-Vibecoded-Utilities/releases/download/v1/Keyboard-XXS-v1.apk) | [ZIP](https://github.com/verysemporna/Verysempornas-Vibecoded-Utilities/releases/download/v1/Keyboard-XXS-v1-source.zip) |
-| DeepCam | 6.0+ | [Download](https://github.com/verysemporna/Verysempornas-Vibecoded-Utilities/releases/download/v1/DeepCam-v1.apk) | [ZIP](https://github.com/verysemporna/Verysempornas-Vibecoded-Utilities/releases/download/v1/DeepCam-v1-source.zip) |
-| Stop Edge Roaming | 10+ | [Download](https://github.com/verysemporna/Verysempornas-Vibecoded-Utilities/releases/download/v1/StopEdgeRoaming-v1.apk) | [ZIP](https://github.com/verysemporna/Verysempornas-Vibecoded-Utilities/releases/download/v1/StopEdgeRoaming-v1-source.zip) |
-| Livewaller | 8.0+ | [Download](https://github.com/verysemporna/Verysempornas-Vibecoded-Utilities/releases/download/v1/Livewaller-v1.apk) | [ZIP](https://github.com/verysemporna/Verysempornas-Vibecoded-Utilities/releases/download/v1/Livewaller-v1-source.zip) |
-| Videview | 7.0+ | [Download](https://github.com/verysemporna/Verysempornas-Vibecoded-Utilities/releases/download/v1/Videview-v1.apk) | [ZIP](https://github.com/verysemporna/Verysempornas-Vibecoded-Utilities/releases/download/v1/Videview-v1-source.zip) |
+`vvu.keyboardxxs` · Android 6.0+
 
-**Installation:** Older installations use a different signing certificate. Back up settings before uninstalling those copies if Android refuses to install the new APKs.
+### DeepCam
+A camera utility for exploring the camera IDs exposed by your device. Switch between available sensors and capture photos using a GPU-assisted viewfinder. Sensor availability depends on the phone and its camera drivers.
 
-## Keyboard XXS
+`vvu.deepcam` · Android 6.0+
 
-`vvu.keyboardxxs`
+### Stop Edge Roaming
+An experimental network guard that uses a local VPN to restrict traffic over roaming, legacy cellular networks, or unknown connections, while allowing Wi-Fi and non-roaming LTE/5G.
 
-Lightest weight keyboard I know of, shame on you everyone for lagging on my Vivo Y30. We have ASCII. Emojis in the U+ tab, which is a subtab within symbols. Hex to input your own Unicode characters. Optional clicks and vibration.
+`vvu.stopedgeroaming` · Android 10+
 
-## DeepCam
+### Livewaller
+A dedicated interface for finding and applying installed Android live wallpapers, independent of your launcher’s wallpaper menu.
 
-`vvu.deepcam`
+`vvu.livewaller` · Android 8.0+
 
-A camera app to use the ""DEPTH"" camera of cheap phones. No depth map because they’re all just cheap 2004 flip phone sensors stuck on for visuals. Manually select camera IDs (2 by default on my Vivo Y30). GPU viewfinder, background photo saving and optional performance readout.
+### Videview
+A video player intended to open media directly from file managers and other applications. It has no launcher shortcut and is designed to act as a video-opening target.
 
-## Stop Edge Roaming
+`vvu.videview` · Android 7.0+
 
-`vvu.stopedgeroaming`
+## Distribution
 
-Experimental mobile data guard. A local VPN drops traffic when it detects roaming, a legacy mobile network or an unknown connection. It allows Wi-Fi and non-roaming LTE or NR. (ChatGPT wrote this idk)
+Each utility is available as a standalone APK, with its own source archive, in [Releases](https://github.com/verysemporna/Verysempornas-Vibecoded-Utilities/releases). The collection is currently at version 1.
 
-## Livewaller
+Android may reject updates over older builds signed with a different certificate. Back up any important settings before uninstalling an older copy.
 
-`vvu.livewaller`
+## Related projects
 
-Live wallpaper manager because choosing your own wallpaper is too scary for OEMs like Vivo.
+- [Tilings](https://github.com/verysemporna/Tilings) — an alternative Android launcher.
+- [Live Vibed Wallpapers](https://github.com/verysemporna/Live-Vibed-Wallpapers) — animated Android wallpapers.
 
-## Videview
+## Credits
 
-`vvu.videview`
-
-Video player without a launcher shortcut, purely for playing videos from your file manager, browser download history or something alike. Set Videview as default when opening a video or in your settings.
-
-## Other projects
-
-- [Tilings](https://github.com/verysemporna/Tilings) — Android launcher.
-- [Live Vibed Wallpapers](https://github.com/verysemporna/Live-Vibed-Wallpapers) — live wallpapers, including Silver Sparkle.
-
-## Contributors
-
-- **[Verysemporna](https://github.com/verysemporna)** I prompt :3
-- **ChatGPT (OpenAI)** Built all of this, brick by brick.
+Created by [Verysemporna](https://github.com/verysemporna) with implementation assistance from ChatGPT (OpenAI).
