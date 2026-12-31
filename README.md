@@ -36,6 +36,11 @@ A touch-through edge glow shows when Android reports thermal throttling. Colors 
 
 `vvu.tachometer` · Android 10+
 
+### Audeview
+Open an audio file from your file manager or share sheet. Audeview displays embedded album art and offers ten-second skips, playback speed controls and repeat. It has no launcher shortcut.
+
+`vvu.audeview` · Android 7.0+
+
 ## Distribution
 
 Each utility is available as a standalone APK, with its own source archive, in [Releases](https://github.com/verysemporna/Verysempornas-Vibecoded-Utilities/releases). The collection is currently at version 1.
