@@ -31,6 +31,11 @@ A video player intended to open media directly from file managers and other appl
 
 `vvu.videview` · Android 7.0+
 
+### Tachometer
+A touch-through edge glow shows when Android reports thermal throttling. Colors range from yellow to red, with a pulsing red warning at emergency and shutdown levels.
+
+`vvu.tachometer` · Android 10+
+
 ## Distribution
 
 Each utility is available as a standalone APK, with its own source archive, in [Releases](https://github.com/verysemporna/Verysempornas-Vibecoded-Utilities/releases). The collection is currently at version 1.
